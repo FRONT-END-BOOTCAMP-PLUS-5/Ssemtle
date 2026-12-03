@@ -21,7 +21,7 @@
     "@prisma/extension-accelerate": "^2.0.2",
     "@react-email/render": "^1.2.3",
     "@svgr/webpack": "^8.1.0",
-    "@tailwindcss/postcss": "^4.1.11",
+    "@tailwindcss/postcss": "^4.3.5",
     "@tanstack/react-query": "^5.84.1",
     "@types/bcryptjs": "^2.4.6",
     "axios": "^1.18.0",
